@@ -6,6 +6,7 @@
 * How do you see this project contributing to your work/firm? 
 * Sort of limitations/restrictions to be aware of; e.g. only open source. 
 * Are there certain documents we will need to write/fill out during the process in regards to the end product? (e.g. manual or likewise) 
+* Will you provide us some test data for developing?
 
 **Client-group relationship**
 * How involved do you wish to be in the process, e.g. progress-reports, meetings 1-2 a month (or more)? 
