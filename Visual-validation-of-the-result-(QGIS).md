@@ -45,14 +45,22 @@ Note: connecting vector layers works in similar way.
 
 ![09](https://user-images.githubusercontent.com/48448469/66369313-88c48680-e9a4-11e9-864f-59a8e57eab78.PNG)
 
-## **Browse for the raster file**
+## **Browse for the raster file and Add**
 
-![10](https://user-images.githubusercontent.com/48448469/66369315-88c48680-e9a4-11e9-8fc7-58697a9ad4a5.PNG)
+![10](https://user-images.githubusercontent.com/48448469/66408422-9bb47680-e9f7-11e9-92bb-49a8af5fca5d.PNG)
 
-Optional:
-* for better geographic context OpenStreetMap can be connected (using Browser Panel)
+## **Layer properties**
 * appearance of layer may be adjusted (e.g. setting the transparency), right-click the layer and select Properties, choose the Transparency tab
 
-![11](https://user-images.githubusercontent.com/48448469/66371014-be6c6e00-e9aa-11e9-9f04-b40af4f55e96.PNG)
+![11](https://user-images.githubusercontent.com/48448469/66408423-9bb47680-e9f7-11e9-99ee-47e147191955.PNG)
 
-![12](https://user-images.githubusercontent.com/48448469/66371013-be6c6e00-e9aa-11e9-9796-4b0dc28e306e.PNG)
+![12](https://user-images.githubusercontent.com/48448469/66408425-9bb47680-e9f7-11e9-8b99-a0c315cdc6b4.PNG)
+
+## See the result
+
+![13](https://user-images.githubusercontent.com/48448469/66408426-9c4d0d00-e9f7-11e9-8989-238425acec7b.PNG)
+
+### Optional:
+* for better geographic context OpenStreetMap can be connected using Browser Panel (switch on the Browser Panel by right-click in the Toolbar area and selecting)
+
+![14](https://user-images.githubusercontent.com/48448469/66408420-9bb47680-e9f7-11e9-89eb-1c8fb9056a99.PNG)
