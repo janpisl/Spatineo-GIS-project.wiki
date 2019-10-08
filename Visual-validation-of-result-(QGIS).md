@@ -1,10 +1,15 @@
 The visual validation of algorithm can be done by comparing result (raster/vector) against the original service (WMS/WFS) using a geographic information system, e.g. QGIS (version 3.4.1 in this case).
 
-Input:
+**Input:**
+
+***
 * url adress of service: http://paikkatieto.ymparisto.fi/arcgis/services/INSPIRE/SYKE_Hydrografia/MapServer/WmsServer
 ![01](https://user-images.githubusercontent.com/48448469/66369188-13f14c80-e9a4-11e9-8895-ec730b66a089.PNG)
 * CRS (coordinate reference system, stored in metadata): 3067
 * georeferenced output
+
+***
+
 
 1. Connecting original service (WMS)
 * Add service layer
