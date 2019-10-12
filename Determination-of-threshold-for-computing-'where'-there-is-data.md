@@ -57,7 +57,7 @@ We can also make somewhat use of Jussi suggestion, where we create a virtual/ima
 
 In summation: 
   1. **Calculate mode and std value over the entire raster**
-  2. **Make all values below _roof(mode*2std)_as NaN-values**
+  2. **Make all values below** _roof(mode*2std)_** as NaN-values**
   3. **Calculate mean of the current raster (raster including NaN and pixel values above the previously calculated mode).**
   4. **Use the mean value calculated in (3.) as the threshold for where there is actually data.**
 
