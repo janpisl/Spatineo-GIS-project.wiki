@@ -53,11 +53,11 @@ Statistical results in:
 ![result_statistics](https://user-images.githubusercontent.com/37792358/66656574-f1cb2900-ec46-11e9-9030-be86061ad016.PNG)
 Now, this shows that the minimum value is -6, the max value is 127, the most frequent value (mode) is 0, and the mean value of the data set is below 0 (-1.26), which generally just tells us that there are a lot more values with negative pixel values (thus no data) than with positive. Therefore, the abundance of these pixels skews the statistics. We could choose to just let the _mode_ value of the data be the threshold (it might be a different situation for other requests, if there are a lot more requests with data than without). 
 
-We can also make somewhat use of Jussi suggestion, where we create a virtual/imaginary bbox only on the areas where there is definitely data. One way by doing that, is by removing all values (making them NaN values) that are below _roof(mode*2std)_. In this way we try to eliminate the present abundant non-data values in a sophisticated manner. Thereafter, calculate statistics with all values that are non-NaN and from this, extract the mean value of the current raster as a threshold for where there is 'definitely' data. We use the mean value of the 'restricted/changed/reduced' data set to set a high enough threshold of which we assume must definitely include data (as several bbox will have said there is data in these pixels).  
+We can also make somewhat use of Jussi suggestion, where we create a virtual/imaginary bbox only on the areas where there is definitely data. One way by doing that, is by removing all values (making them NaN values) that are below _roof(mode + 2std)_. In this way we try to eliminate the present abundant non-data values in a sophisticated manner. Thereafter, calculate statistics with all values that are non-NaN and from this, extract the mean value of the current raster as a threshold for where there is 'definitely' data. We use the mean value of the 'restricted/changed/reduced' data set to set a high enough threshold of which we assume must definitely include data (as several bbox will have said there is data in these pixels).  
 
 In summation: 
   1. **Calculate mode and std value over the entire raster**
-  2. **Make all values below** _roof(mode*2std)_ **as NaN-values**
+  2. **Make all values below** _roof(mode + 2std)_ **as NaN-values**
   3. **Calculate mean of the current raster (raster including NaN and pixel values above the previously calculated mode).**
   4. **Use the mean value calculated in (3.) as the threshold for where there is actually data.**
 
