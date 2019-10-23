@@ -10,7 +10,7 @@ _A raster with integer values, where high values (white spaces) states the _Imag
 Now, in order to turn the heat-map into a binary raster a threshold value for what the pixels values must be in order to **definitely** include data must be defined. 
 
 # Threshold definition for abundance of 'no data' bbox 
-Now, the raster computes for each LayerKey which is connected to a specific layer. However, this also means that there will be an arbitrary amount of raster's for each data-file (requests) we receive (with an arbitrary amount of responses) and there will be no definite threshold for ALL rasters that states _that here is definitely data_. In order words, we will have to create a dynamic threshold estimation which for each LayerKey with the pixel value information will determine the threshold by statistics. 
+Now, the raster computes for each LayerKey which is connected to a specific layer. However, this also means that there will be an arbitrary amount of raster's for each data-file (requests) we receive (with an arbitrary amount of responses) and there will be no definite threshold for ALL rasters that states _that here is definitely data_. In other words, we will have to create a dynamic threshold estimation which for each LayerKey with the pixel value information will determine the threshold by statistics. 
 
 Now, we will not necessarily be able to assume a common distribution of the pixel values for all LayerKey's, as the distribution will be arbitrary and depending on the results of the each response to the request made. 
 We make a quick analysis of the pixels values of one the LayerKey's to see the distribution and statistical values in RStudio: 
@@ -73,7 +73,7 @@ It is clear from here, that it is NOT necessary to filter out abundant pixels th
 
 Now, to be able to discriminate between a scenario of abundant 'no data' bbox and 'definitely data' bbox, we must introduce a constraint to the code: 
 
-_If the number of pixels with a value above the mean value is more than half of the entire amount of pixels, if is a case of many 'definitely data' bbox and therefore, we will use only the mean value as the threshold without no filtering of skewing data._
+_If the number of pixels with a value above the mean value is more than half of the entire amount of pixels, it is a case of many 'definitely data' bbox and therefore, we will use only the mean value as the threshold without no filtering of skewing data._
 
 The constraint, for the used code, will then look something like: 
 ```
