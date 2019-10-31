@@ -16,7 +16,7 @@ Pressing the time tracking site, you will come to this website:
 ![image](https://user-images.githubusercontent.com/37792358/67921738-642d8a00-fbb1-11e9-8158-571c45fcf796.png)
 From here, you can either write manually the time you have used on a specific task (as it is set up now) or you can track it, by pressing the icon highlighted below. 
 ![image](https://user-images.githubusercontent.com/37792358/67921792-8fb07480-fbb1-11e9-99e2-e9ea70665bc5.png)
-When tracking the time, please fill out the correct project (which is your task). Do that, by selecting the task with your name - this puts the hours that you have spent on that task, where I have put the remaining hours we are supposed to work (120 hours) to each of our 'tasks'. 
+When tracking the time, please fill out the correct project (which is your task). Do that, by selecting the task with your name - this puts the hours that you have spent on that task, where I have put the remaining hours we are supposed to work (240 hours) to each of our 'tasks'. 
 ![image](https://user-images.githubusercontent.com/37792358/67921875-cbe3d500-fbb1-11e9-892d-db6cd6353900.png)
 Please put the correct label to your assignment. Any work that is 'course-related' like _Midterm check, Facilitation meeting etc._ should be labelled as **Course-based activity** and anything directly related to our project in our own work like _individual work, advisor meeting etc._ should be labelled as **Group-based activity**. 
 After that, enter the date of which you have been worked and the time you have worked on the assignment, and press the 'ADD' button. 
